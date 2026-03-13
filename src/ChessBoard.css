@@ -1,0 +1,21 @@
+.chessboard {
+  display: inline-block;
+  border: 4px solid #333;
+}
+
+.row {
+  display: flex;
+}
+
+.square {
+  width: 60px;
+  height: 60px;
+}
+
+.square.light {
+  background-color: #fff6f6; /* light beige */
+}
+
+.square.dark {
+  background-color: #050505; /* brown */
+}

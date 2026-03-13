@@ -1,0 +1,166 @@
+/* =============================================
+   Conference.css — ACMS-2026 Banner Styles
+   ============================================= */
+
+/* ---------- Page Wrapper ---------- */
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #e8eaf6 0%, #c5cae9 50%, #dde3f8 100%);
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  padding: 40px 20px;
+}
+
+/* ---------- Banner Wrapper ---------- */
+.banner-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 860px;
+
+  /* Entrance animation */
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.banner-wrapper.fade-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---------- Blue Card ---------- */
+.card {
+  position: relative;
+  width: 100%;
+  background: linear-gradient(135deg, #3a5bd9 0%, #4a6ee8 40%, #3f8bef 100%);
+  border-radius: 18px;
+  padding: 38px 48px 44px;
+  text-align: center;
+  box-shadow:
+    0 12px 60px rgba(58, 91, 217, 0.45),
+    0 4px 20px rgba(58, 91, 217, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.18);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-sizing: border-box;
+}
+
+/* ---------- Shimmer Overlay ---------- */
+.shimmer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 50%;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.08) 0%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  border-radius: 18px 18px 0 0;
+  pointer-events: none;
+}
+
+/* ---------- Subtitle ---------- */
+.subtitle-text {
+  position: relative;
+  z-index: 1;
+  margin: 0 0 12px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #f9c84a;
+  letter-spacing: 0.04em;
+}
+
+/* ---------- Main Title ---------- */
+.main-title {
+  position: relative;
+  z-index: 1;
+  margin: 0 0 20px;
+  font-size: clamp(18px, 3vw, 26px);
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: 0.06em;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+
+/* ---------- Acronym ---------- */
+.acronym-wrap {
+  position: relative;
+  z-index: 1;
+  display: inline-block;
+}
+
+.acronym-text {
+  font-size: clamp(28px, 5vw, 44px);
+  font-weight: 900;
+  color: #ff6820;
+  letter-spacing: 0.05em;
+  display: inline-block;
+  text-shadow: 0 2px 12px rgba(255, 104, 32, 0.35);
+  transition: transform 0.2s ease, text-shadow 0.2s ease;
+  cursor: default;
+}
+
+.acronym-text:hover {
+  transform: scale(1.04);
+  text-shadow: 0 4px 20px rgba(255, 104, 32, 0.55);
+}
+
+/* ---------- Date Badge ---------- */
+.date-badge {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: linear-gradient(135deg, #2ab7ca 0%, #1e9db5 100%);
+  border-radius: 0 0 14px 14px;
+  padding: 14px 36px;
+  margin-top: -4px;
+  box-shadow:
+    0 8px 30px rgba(30, 157, 181, 0.45),
+    0 2px 8px rgba(30, 157, 181, 0.3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: default;
+}
+
+.date-badge:hover {
+  transform: translateY(2px);
+  box-shadow:
+    0 6px 24px rgba(30, 157, 181, 0.5),
+    0 2px 8px rgba(30, 157, 181, 0.35);
+}
+
+/* ---------- Calendar Icon ---------- */
+.cal-icon {
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+}
+
+/* ---------- Date Text ---------- */
+.date-text {
+  font-size: 18px;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: 0.04em;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 600px) {
+  .card {
+    padding: 28px 24px 34px;
+  }
+
+  .date-badge {
+    padding: 12px 24px;
+  }
+
+  .date-text {
+    font-size: 15px;
+  }
+}

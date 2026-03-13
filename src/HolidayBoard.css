@@ -1,0 +1,32 @@
+.holiday-board {
+  width: 60%;
+  margin: 20px auto;
+  padding: 20px;
+  border: 2px solid #444;
+  border-radius: 8px;
+  background-color: #e4fa78;
+  font-family: Arial, sans-serif;
+}
+
+.holiday-board h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.holiday-board ol {
+  list-style-type: decimal;
+  padding-left: 20px;
+}
+
+.holiday-board ul {
+  list-style-type: circle;
+  margin-top: 5px;
+  margin-bottom: 10px;
+  padding-left: 20px;
+}
+
+.holiday-board li {
+  margin: 8px 0;
+  color: #222;
+}
